@@ -1,2 +1,2 @@
 # Minezera
-Terceirãoe e Maria
+Terceirão e Maria
